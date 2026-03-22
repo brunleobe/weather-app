@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark *));
+
+body {
+  margin: 0;
+  overflow: hidden;
+}
